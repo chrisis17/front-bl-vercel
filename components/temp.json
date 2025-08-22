@@ -1,0 +1,1749 @@
+{
+  "datos": [
+    {
+      "DESCRIPCION": "PG TAP H-CUE-H+R/T",
+      "ESPECIFICA": "40155-0",
+      "ESPECIFICA_SOLO": "40155",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REMALLE /PA\u00d1O",
+      "ESPECIFICA": "19123-1",
+      "ESPECIFICA_SOLO": "19123",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REC/ENR/TIR TE/JER",
+      "ESPECIFICA": "19188-2",
+      "ESPECIFICA_SOLO": "19188",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PREP/2 ET LACOS+HI",
+      "ESPECIFICA": "3776-0",
+      "ESPECIFICA_SOLO": "3776",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "CERR CUELL+HI",
+      "ESPECIFICA": "25406-0",
+      "ESPECIFICA_SOLO": "25406",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "ESPECF  TIEM \" 0 \"",
+      "ESPECIFICA": "5379-0",
+      "ESPECIFICA_SOLO": "5379",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "MR+FJ 2 ET (---)+H",
+      "ESPECIFICA": "39890-0",
+      "ESPECIFICA_SOLO": "39890",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "MR/PG COCO/ESP+HI",
+      "ESPECIFICA": "35644-0",
+      "ESPECIFICA_SOLO": "35644",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "BAS/FAL/CIR/L+EMP",
+      "ESPECIFICA": "31387-0",
+      "ESPECIFICA_SOLO": "31387",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PREP 3/ETIQ 2DB+HI",
+      "ESPECIFICA": "41391-0",
+      "ESPECIFICA_SOLO": "41391",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "HABILIT D/COLL/TIR",
+      "ESPECIFICA": "19125-0",
+      "ESPECIFICA_SOLO": "19125",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "HABILIT+EMB/CUE RB",
+      "ESPECIFICA": "19973-0",
+      "ESPECIFICA_SOLO": "19973",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "DE/ PRE D/ACA M-11",
+      "ESPECIFICA": "26777-0",
+      "ESPECIFICA_SOLO": "26777",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "RECB CUE/FTE+ND+HI",
+      "ESPECIFICA": "40624-0",
+      "ESPECIFICA_SOLO": "40624",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REC/2+ND/TAP+HIL",
+      "ESPECIFICA": "3311-0",
+      "ESPECIFICA_SOLO": "3311",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "BAST MC+NIV+ENRR ",
+      "ESPECIFICA": "17430-0",
+      "ESPECIFICA_SOLO": "17430",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "UN HOM S/TRE+ENROS",
+      "ESPECIFICA": "16124-0",
+      "ESPECIFICA_SOLO": "16124",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "VO+PG CUE/DELG+HI",
+      "ESPECIFICA": "14417-0",
+      "ESPECIFICA_SOLO": "14417",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PG/MC+ND/TAP+JS",
+      "ESPECIFICA": "37849-2",
+      "ESPECIFICA_SOLO": "37849",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "COS/MC+E+EST+VP+JS",
+      "ESPECIFICA": "37650-2",
+      "ESPECIFICA_SOLO": "37650",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-05-642",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PG TAP H-CUE-H+R/T",
+      "ESPECIFICA": "40155-0",
+      "ESPECIFICA_SOLO": "40155",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REMALLE /PA\u00d1O",
+      "ESPECIFICA": "19123-1",
+      "ESPECIFICA_SOLO": "19123",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REC/ENR/TIR TE/JER",
+      "ESPECIFICA": "19188-2",
+      "ESPECIFICA_SOLO": "19188",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PREP/2 ET LACOS+HI",
+      "ESPECIFICA": "3776-0",
+      "ESPECIFICA_SOLO": "3776",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "CERR CUELL+HI",
+      "ESPECIFICA": "25406-0",
+      "ESPECIFICA_SOLO": "25406",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "ESPECF  TIEM \" 0 \"",
+      "ESPECIFICA": "5379-0",
+      "ESPECIFICA_SOLO": "5379",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "MR+FJ 2 ET (---)+H",
+      "ESPECIFICA": "39890-0",
+      "ESPECIFICA_SOLO": "39890",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "MR/PG COCO/ESP+HI",
+      "ESPECIFICA": "35644-0",
+      "ESPECIFICA_SOLO": "35644",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "BAS/FAL/CIR/L+EMP",
+      "ESPECIFICA": "31387-0",
+      "ESPECIFICA_SOLO": "31387",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PREP 3/ETIQ 2DB+HI",
+      "ESPECIFICA": "41391-0",
+      "ESPECIFICA_SOLO": "41391",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "HABILIT D/COLL/TIR",
+      "ESPECIFICA": "19125-0",
+      "ESPECIFICA_SOLO": "19125",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "HABILIT+EMB/CUE RB",
+      "ESPECIFICA": "19973-0",
+      "ESPECIFICA_SOLO": "19973",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "DE/ PRE D/ACA M-11",
+      "ESPECIFICA": "26777-0",
+      "ESPECIFICA_SOLO": "26777",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "RECB CUE/FTE+ND+HI",
+      "ESPECIFICA": "40624-0",
+      "ESPECIFICA_SOLO": "40624",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REC/2+ND/TAP+HIL",
+      "ESPECIFICA": "3311-0",
+      "ESPECIFICA_SOLO": "3311",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "BAST MC+NIV+ENRR ",
+      "ESPECIFICA": "17430-0",
+      "ESPECIFICA_SOLO": "17430",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "UN HOM S/TRE+ENROS",
+      "ESPECIFICA": "16124-0",
+      "ESPECIFICA_SOLO": "16124",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "VO+PG CUE/DELG+HI",
+      "ESPECIFICA": "14417-0",
+      "ESPECIFICA_SOLO": "14417",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PG/MC+ND/TAP+JS",
+      "ESPECIFICA": "37849-2",
+      "ESPECIFICA_SOLO": "37849",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "COS/MC+E+EST+VP+JS",
+      "ESPECIFICA": "37650-2",
+      "ESPECIFICA_SOLO": "37650",
+      "ESTILO_CLIENTE": "TH6541-23",
+      "ESTILO_NETTALCO": "A0534",
+      "ORDEN_COSTURA": "679869-06-648",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PG TAP H-CUE-H+R/T",
+      "ESPECIFICA": "40155-0",
+      "ESPECIFICA_SOLO": "40155",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "REMALLE /PA\u00d1O",
+      "ESPECIFICA": "19123-1",
+      "ESPECIFICA_SOLO": "19123",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "REC/ENR/TIR TE/JER",
+      "ESPECIFICA": "19188-2",
+      "ESPECIFICA_SOLO": "19188",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "PREP/2 ET LACOS+HI",
+      "ESPECIFICA": "3776-0",
+      "ESPECIFICA_SOLO": "3776",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "MR+C/FOR+VO+FJ/IF",
+      "ESPECIFICA": "41778-0",
+      "ESPECIFICA_SOLO": "41778",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "ESPECF  TIEM \" 0 \"",
+      "ESPECIFICA": "5379-0",
+      "ESPECIFICA_SOLO": "5379",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "MR+FJ 2 ET (---)+H",
+      "ESPECIFICA": "39890-0",
+      "ESPECIFICA_SOLO": "39890",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "PREP 3/ETIQ 2DB+HI",
+      "ESPECIFICA": "41391-0",
+      "ESPECIFICA_SOLO": "41391",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "MR/PG COCO/ESP+HI",
+      "ESPECIFICA": "35644-0",
+      "ESPECIFICA_SOLO": "35644",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "BAS/FAL/CIR/L+EMP",
+      "ESPECIFICA": "31387-0",
+      "ESPECIFICA_SOLO": "31387",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "DE/ PRE D/ACA M-14",
+      "ESPECIFICA": "26761-0",
+      "ESPECIFICA_SOLO": "26761",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "HABILIT+EMB/CUE RB",
+      "ESPECIFICA": "19973-0",
+      "ESPECIFICA_SOLO": "19973",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "HABILIT D/COLL/TIR",
+      "ESPECIFICA": "19125-0",
+      "ESPECIFICA_SOLO": "19125",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "RECB CUE/FTE+ND+HI",
+      "ESPECIFICA": "40624-0",
+      "ESPECIFICA_SOLO": "40624",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "RCB/2 MGA/CIR+ND+V",
+      "ESPECIFICA": "18417-0",
+      "ESPECIFICA_SOLO": "18417",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "BAST MC+NIV+ENRR ",
+      "ESPECIFICA": "17430-0",
+      "ESPECIFICA_SOLO": "17430",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "CERR/MC+JS+VP",
+      "ESPECIFICA": "34124-1",
+      "ESPECIFICA_SOLO": "34124",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "UN HOM S/TRE+ENROS",
+      "ESPECIFICA": "16124-0",
+      "ESPECIFICA_SOLO": "16124",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "JL/PG CUE/LY/FIJ+H",
+      "ESPECIFICA": "38972-2",
+      "ESPECIFICA_SOLO": "38972",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "COS+E+MG/CIR+VP+JS",
+      "ESPECIFICA": "39896-1",
+      "ESPECIFICA_SOLO": "39896",
+      "ESTILO_CLIENTE": "TH1265-23",
+      "ESTILO_NETTALCO": "A0620",
+      "ORDEN_COSTURA": "684053-08-003",
+      "TARIFADO": 28204
+    },
+    {
+      "DESCRIPCION": "PG TAP H-CUE-H+R/T",
+      "ESPECIFICA": "40155-0",
+      "ESPECIFICA_SOLO": "40155",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REMALLE /PA\u00d1O",
+      "ESPECIFICA": "19123-1",
+      "ESPECIFICA_SOLO": "19123",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REC/ENR/TIR TE/JER",
+      "ESPECIFICA": "19188-2",
+      "ESPECIFICA_SOLO": "19188",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PREP/2 ET LACOS+HI",
+      "ESPECIFICA": "3776-0",
+      "ESPECIFICA_SOLO": "3776",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "CERR CUELL+HI",
+      "ESPECIFICA": "25406-0",
+      "ESPECIFICA_SOLO": "25406",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "ESPECF  TIEM \" 0 \"",
+      "ESPECIFICA": "5379-0",
+      "ESPECIFICA_SOLO": "5379",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "MR+FJ 2 ET (---)+H",
+      "ESPECIFICA": "39890-0",
+      "ESPECIFICA_SOLO": "39890",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PREP 3/ETIQ 2DB+HI",
+      "ESPECIFICA": "41391-0",
+      "ESPECIFICA_SOLO": "41391",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "MR/PG COCO/ESP+HI",
+      "ESPECIFICA": "35644-0",
+      "ESPECIFICA_SOLO": "35644",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "BAS/FAL/CIR/L+EMP",
+      "ESPECIFICA": "31387-0",
+      "ESPECIFICA_SOLO": "31387",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "HABILIT D/COLL/TIR",
+      "ESPECIFICA": "19125-0",
+      "ESPECIFICA_SOLO": "19125",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "HABILIT+EMB/CUE RB",
+      "ESPECIFICA": "19973-0",
+      "ESPECIFICA_SOLO": "19973",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "DE/ PRE D/ACA M-11",
+      "ESPECIFICA": "26777-0",
+      "ESPECIFICA_SOLO": "26777",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "RECB CUE/FTE+ND+HI",
+      "ESPECIFICA": "40624-0",
+      "ESPECIFICA_SOLO": "40624",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REC/2+ND/TAP+HIL",
+      "ESPECIFICA": "3311-0",
+      "ESPECIFICA_SOLO": "3311",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "BAST MC+NIV+ENRR ",
+      "ESPECIFICA": "17430-0",
+      "ESPECIFICA_SOLO": "17430",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "UN HOM S/TRE+ENROS",
+      "ESPECIFICA": "16124-0",
+      "ESPECIFICA_SOLO": "16124",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "VO+PG CUE/DELG+HI",
+      "ESPECIFICA": "14417-0",
+      "ESPECIFICA_SOLO": "14417",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PG/MC+ND/TAP+JS",
+      "ESPECIFICA": "37849-2",
+      "ESPECIFICA_SOLO": "37849",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "COS/MC+E+EST+VP+JS",
+      "ESPECIFICA": "37650-2",
+      "ESPECIFICA_SOLO": "37650",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0525",
+      "ORDEN_COSTURA": "679834-07-921",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PG TAP H-CUE-H+R/T",
+      "ESPECIFICA": "40155-0",
+      "ESPECIFICA_SOLO": "40155",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REMALLE /PA\u00d1O",
+      "ESPECIFICA": "19123-1",
+      "ESPECIFICA_SOLO": "19123",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REC/ENR/TIR TE/JER",
+      "ESPECIFICA": "19188-2",
+      "ESPECIFICA_SOLO": "19188",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PREP/2 ET LACOS+HI",
+      "ESPECIFICA": "3776-0",
+      "ESPECIFICA_SOLO": "3776",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "CERR CUELL+HI",
+      "ESPECIFICA": "25406-0",
+      "ESPECIFICA_SOLO": "25406",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "ESPECF  TIEM \" 0 \"",
+      "ESPECIFICA": "5379-0",
+      "ESPECIFICA_SOLO": "5379",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "MR+FJ 2 ET (---)+H",
+      "ESPECIFICA": "39890-0",
+      "ESPECIFICA_SOLO": "39890",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "MR/PG COCO/ESP+HI",
+      "ESPECIFICA": "35644-0",
+      "ESPECIFICA_SOLO": "35644",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "BAS/FAL/CIR/L+EMP",
+      "ESPECIFICA": "31387-0",
+      "ESPECIFICA_SOLO": "31387",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PREP 3/ETIQ 2DB+HI",
+      "ESPECIFICA": "41391-0",
+      "ESPECIFICA_SOLO": "41391",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "HABILIT D/COLL/TIR",
+      "ESPECIFICA": "19125-0",
+      "ESPECIFICA_SOLO": "19125",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "TENDIDO CUE/RIB",
+      "ESPECIFICA": "19972-0",
+      "ESPECIFICA_SOLO": "19972",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "HABILIT+EMB/CUE RB",
+      "ESPECIFICA": "19973-0",
+      "ESPECIFICA_SOLO": "19973",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "DE/ PRE D/ACA M-11",
+      "ESPECIFICA": "26777-0",
+      "ESPECIFICA_SOLO": "26777",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "RECB CUE/FTE+ND+HI",
+      "ESPECIFICA": "40624-0",
+      "ESPECIFICA_SOLO": "40624",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "REC/2+ND/TAP+HIL",
+      "ESPECIFICA": "3311-0",
+      "ESPECIFICA_SOLO": "3311",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "BAST MC+NIV+ENRR ",
+      "ESPECIFICA": "17430-0",
+      "ESPECIFICA_SOLO": "17430",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "UN HOM S/TRE+ENROS",
+      "ESPECIFICA": "16124-0",
+      "ESPECIFICA_SOLO": "16124",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "VO+PG CUE/DELG+HI",
+      "ESPECIFICA": "14417-0",
+      "ESPECIFICA_SOLO": "14417",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "PG/MC+ND/TAP+JS",
+      "ESPECIFICA": "37849-2",
+      "ESPECIFICA_SOLO": "37849",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    },
+    {
+      "DESCRIPCION": "COS/MC+E+EST+VP+JS",
+      "ESPECIFICA": "37650-2",
+      "ESPECIFICA_SOLO": "37650",
+      "ESTILO_CLIENTE": "TH6565-23",
+      "ESTILO_NETTALCO": "A0522",
+      "ORDEN_COSTURA": "679832-09-566",
+      "TARIFADO": 27437
+    }
+  ],
+  "errores": {
+    "especificas_sin_operario": [
+      {
+        "descripcion": "REMALLE /PA\u00d1O",
+        "id_especifica": "19123-1",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "REC/ENR/TIR TE/JER",
+        "id_especifica": "19188-2",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "MR/PG COCO/ESP+HI",
+        "id_especifica": "35644-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "BAS/FAL/CIR/L+EMP",
+        "id_especifica": "31387-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "PREP 3/ETIQ 2DB+HI",
+        "id_especifica": "41391-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "HABILIT D/COLL/TIR",
+        "id_especifica": "19125-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "TENDIDO CUE/RIB",
+        "id_especifica": "19972-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "HABILIT+EMB/CUE RB",
+        "id_especifica": "19973-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "DE/ PRE D/ACA M-11",
+        "id_especifica": "26777-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-05-642",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "REMALLE /PA\u00d1O",
+        "id_especifica": "19123-1",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "REC/ENR/TIR TE/JER",
+        "id_especifica": "19188-2",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "MR/PG COCO/ESP+HI",
+        "id_especifica": "35644-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "BAS/FAL/CIR/L+EMP",
+        "id_especifica": "31387-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "PREP 3/ETIQ 2DB+HI",
+        "id_especifica": "41391-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "HABILIT D/COLL/TIR",
+        "id_especifica": "19125-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "TENDIDO CUE/RIB",
+        "id_especifica": "19972-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "HABILIT+EMB/CUE RB",
+        "id_especifica": "19973-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "DE/ PRE D/ACA M-11",
+        "id_especifica": "26777-0",
+        "id_estilo_nettalco": "A0534",
+        "id_orden_costura": "679869-06-648",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "REMALLE /PA\u00d1O",
+        "id_especifica": "19123-1",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "REC/ENR/TIR TE/JER",
+        "id_especifica": "19188-2",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "PREP 3/ETIQ 2DB+HI",
+        "id_especifica": "41391-0",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "MR/PG COCO/ESP+HI",
+        "id_especifica": "35644-0",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "BAS/FAL/CIR/L+EMP",
+        "id_especifica": "31387-0",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "DE/ PRE D/ACA M-14",
+        "id_especifica": "26761-0",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "TENDIDO CUE/RIB",
+        "id_especifica": "19972-0",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "HABILIT+EMB/CUE RB",
+        "id_especifica": "19973-0",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "HABILIT D/COLL/TIR",
+        "id_especifica": "19125-0",
+        "id_estilo_nettalco": "A0620",
+        "id_orden_costura": "684053-08-003",
+        "id_tarifado": 28204
+      },
+      {
+        "descripcion": "REMALLE /PA\u00d1O",
+        "id_especifica": "19123-1",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "REC/ENR/TIR TE/JER",
+        "id_especifica": "19188-2",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "PREP 3/ETIQ 2DB+HI",
+        "id_especifica": "41391-0",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "MR/PG COCO/ESP+HI",
+        "id_especifica": "35644-0",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "BAS/FAL/CIR/L+EMP",
+        "id_especifica": "31387-0",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "HABILIT D/COLL/TIR",
+        "id_especifica": "19125-0",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "TENDIDO CUE/RIB",
+        "id_especifica": "19972-0",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "HABILIT+EMB/CUE RB",
+        "id_especifica": "19973-0",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "DE/ PRE D/ACA M-11",
+        "id_especifica": "26777-0",
+        "id_estilo_nettalco": "A0525",
+        "id_orden_costura": "679834-07-921",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "REMALLE /PA\u00d1O",
+        "id_especifica": "19123-1",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "REC/ENR/TIR TE/JER",
+        "id_especifica": "19188-2",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "MR/PG COCO/ESP+HI",
+        "id_especifica": "35644-0",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "BAS/FAL/CIR/L+EMP",
+        "id_especifica": "31387-0",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "PREP 3/ETIQ 2DB+HI",
+        "id_especifica": "41391-0",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "HABILIT D/COLL/TIR",
+        "id_especifica": "19125-0",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "TENDIDO CUE/RIB",
+        "id_especifica": "19972-0",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "HABILIT+EMB/CUE RB",
+        "id_especifica": "19973-0",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      },
+      {
+        "descripcion": "DE/ PRE D/ACA M-11",
+        "id_especifica": "26777-0",
+        "id_estilo_nettalco": "A0522",
+        "id_orden_costura": "679832-09-566",
+        "id_tarifado": 27437
+      }
+    ]
+  },
+  "es_dia": true,
+  "fecha": "2025-07-16 12:08:41",
+  "hay_errores": true,
+  "id": "242a7667-810c-48f3-b9e4-3a93e6a41aaf",
+  "linea": "04",
+  "operador_especifica": [
+    {
+      "activo": true,
+      "descripcion": "ESPECF  TIEM \" 0 \"",
+      "eficiencia": 0.7968213473518744,
+      "id_especifica": "5379-0",
+      "id_operador": "O00A400",
+      "nombre": "SANCHEZ VASQUEZ DANIEL HENRY",
+      "tipocalc": "Gen\u00e9rica"
+    },
+    {
+      "activo": true,
+      "descripcion": "PREP/2 ET LACOS+HI",
+      "eficiencia": 0.7526615679941497,
+      "id_especifica": "3776-0",
+      "id_operador": "O000330",
+      "nombre": "GARCIA DEL RIO CARMEN HERMELINDA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+FJ 2 ET (---)+H",
+      "eficiencia": 0.8360293046858371,
+      "id_especifica": "39890-0",
+      "id_operador": "O000330",
+      "nombre": "GARCIA DEL RIO CARMEN HERMELINDA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "BAST MC+NIV+ENRR ",
+      "eficiencia": 0.709168793292016,
+      "id_especifica": "17430-0",
+      "id_operador": "O009791",
+      "nombre": "MEZA SALVATIERRA ROXANA MARITZA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/MC+ND/TAP+JS",
+      "eficiencia": 1.2569283083026352,
+      "id_especifica": "37849-2",
+      "id_operador": "O00F412",
+      "nombre": "ROQUE RIOJAS MARCO ANTONIO",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "COS/MC+E+EST+VP+JS",
+      "eficiencia": 1.2035823599453588,
+      "id_especifica": "37650-2",
+      "id_operador": "O00F412",
+      "nombre": "ROQUE RIOJAS MARCO ANTONIO",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "CERR/MC+JS+VP",
+      "eficiencia": 1.0047239152338008,
+      "id_especifica": "34124-1",
+      "id_operador": "O00F412",
+      "nombre": "ROQUE RIOJAS MARCO ANTONIO",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "COS+E+MG/CIR+VP+JS",
+      "eficiencia": 1.0549593545720366,
+      "id_especifica": "39896-1",
+      "id_operador": "O00F412",
+      "nombre": "ROQUE RIOJAS MARCO ANTONIO",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "BAST MC+NIV+ENRR ",
+      "eficiencia": 0.7764325831084233,
+      "id_especifica": "17430-0",
+      "id_operador": "O00F854",
+      "nombre": "HUANCAS TINEO NIVER",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG TAP H-CUE-H+R/T",
+      "eficiencia": 0.5571540988093608,
+      "id_especifica": "40155-0",
+      "id_operador": "O00F587",
+      "nombre": "SOTELO LLACCHUA MARCELINA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "RECB CUE/FTE+ND+HI",
+      "eficiencia": 1.0586483219301852,
+      "id_especifica": "40624-0",
+      "id_operador": "O00F587",
+      "nombre": "SOTELO LLACCHUA MARCELINA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "REC/2+ND/TAP+HIL",
+      "eficiencia": 0.7218826687705888,
+      "id_especifica": "3311-0",
+      "id_operador": "O00F587",
+      "nombre": "SOTELO LLACCHUA MARCELINA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/MC+ND/TAP+JS",
+      "eficiencia": 1.4091502577377943,
+      "id_especifica": "37849-2",
+      "id_operador": "O00H726",
+      "nombre": "ATOCCSA CONDOR LUIS MIGUEL",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "CERR/MC+JS+VP",
+      "eficiencia": 1.0860558962430393,
+      "id_especifica": "34124-1",
+      "id_operador": "O00H726",
+      "nombre": "ATOCCSA CONDOR LUIS MIGUEL",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "COS+E+MG/CIR+VP+JS",
+      "eficiencia": 1.0295100222717148,
+      "id_especifica": "39896-1",
+      "id_operador": "O00H726",
+      "nombre": "ATOCCSA CONDOR LUIS MIGUEL",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "COS/MC+E+EST+VP+JS",
+      "eficiencia": 1.000404933551068,
+      "id_especifica": "37650-2",
+      "id_operador": "O00H727",
+      "nombre": "HUAMANI YARANGA JUNIOR JAVIER",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "CERR/MC+JS+VP",
+      "eficiencia": 0.8864322654541668,
+      "id_especifica": "34124-1",
+      "id_operador": "O00H727",
+      "nombre": "HUAMANI YARANGA JUNIOR JAVIER",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "COS+E+MG/CIR+VP+JS",
+      "eficiencia": 0.7181305165677905,
+      "id_especifica": "39896-1",
+      "id_operador": "O00H727",
+      "nombre": "HUAMANI YARANGA JUNIOR JAVIER",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+FJ 2 ET (---)+H",
+      "eficiencia": 0.688590438639724,
+      "id_especifica": "39890-0",
+      "id_operador": "O00H317",
+      "nombre": "SINTI PEZO FLOR DE MARIA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "REC/2+ND/TAP+HIL",
+      "eficiencia": 0.4643518307897435,
+      "id_especifica": "3311-0",
+      "id_operador": "O00H317",
+      "nombre": "SINTI PEZO FLOR DE MARIA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "VO+PG CUE/DELG+HI",
+      "eficiencia": 1.243372578807444,
+      "id_especifica": "14417-0",
+      "id_operador": "O00H737",
+      "nombre": "URIARTE YOVERA CLAUDIA PAMELA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "JL/PG CUE/LY/FIJ+H",
+      "eficiencia": 1.029303717681998,
+      "id_especifica": "38972-2",
+      "id_operador": "O00H737",
+      "nombre": "URIARTE YOVERA CLAUDIA PAMELA",
+      "tipocalc": "Gen\u00e9rica"
+    },
+    {
+      "activo": true,
+      "descripcion": "ESPECF  TIEM \" 0 \"",
+      "eficiencia": 0.5086099957562106,
+      "id_especifica": "5379-0",
+      "id_operador": "O00H961",
+      "nombre": "MORALES ARISTA VICTOR PERCY",
+      "tipocalc": "Gen\u00e9rica"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG TAP H-CUE-H+R/T",
+      "eficiencia": 1.2852033312737683,
+      "id_especifica": "40155-0",
+      "id_operador": "O00J225",
+      "nombre": "CORI TARAZONA DANY MARILUZ",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG TAP H-CUE-H+R/T",
+      "eficiencia": 1.5009429015610771,
+      "id_especifica": "40155-0",
+      "id_operador": "O00J255",
+      "nombre": "VALDERA SANTISTEBAN ELVIS YHOEL",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "RECB CUE/FTE+ND+HI",
+      "eficiencia": 0.6066625033006551,
+      "id_especifica": "40624-0",
+      "id_operador": "O00J246",
+      "nombre": "VARGAS FLORES LIZETH",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "VO+PG CUE/DELG+HI",
+      "eficiencia": 0.9556553511355771,
+      "id_especifica": "14417-0",
+      "id_operador": "O00J246",
+      "nombre": "VARGAS FLORES LIZETH",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+C/FOR+VO+FJ/IF",
+      "eficiencia": 0.8215130624297757,
+      "id_especifica": "41778-0",
+      "id_operador": "O00J246",
+      "nombre": "VARGAS FLORES LIZETH",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "JL/PG CUE/LY/FIJ+H",
+      "eficiencia": 0.9365615590100531,
+      "id_especifica": "38972-2",
+      "id_operador": "O00J246",
+      "nombre": "VARGAS FLORES LIZETH",
+      "tipocalc": "Gen\u00e9rica"
+    },
+    {
+      "activo": true,
+      "descripcion": "UN HOM S/TRE+ENROS",
+      "eficiencia": 1.0932629759359505,
+      "id_especifica": "16124-0",
+      "id_operador": "O00J156",
+      "nombre": "FALCON VERAMENDI JAZMIN ROCIO",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "REC/2+ND/TAP+HIL",
+      "eficiencia": 0.8035274144514571,
+      "id_especifica": "3311-0",
+      "id_operador": "O00J311",
+      "nombre": "YUCRA CASTILLO NOEMI",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "RCB/2 MGA/CIR+ND+V",
+      "eficiencia": 0.9537877873170608,
+      "id_especifica": "18417-0",
+      "id_operador": "O00J311",
+      "nombre": "YUCRA CASTILLO NOEMI",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "CERR/MC+JS+VP",
+      "eficiencia": 0.7710354460005285,
+      "id_especifica": "34124-1",
+      "id_operador": "O00J311",
+      "nombre": "YUCRA CASTILLO NOEMI",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "CERR CUELL+HI",
+      "eficiencia": 0.8644091351276231,
+      "id_especifica": "25406-0",
+      "id_operador": "O00J625",
+      "nombre": "LOPEZ RAMOS MARILYN SUSANA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+C/FOR+VO+FJ/IF",
+      "eficiencia": 0.5695899220367352,
+      "id_especifica": "41778-0",
+      "id_operador": "O00J625",
+      "nombre": "LOPEZ RAMOS MARILYN SUSANA",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+FJ 2 ET (---)+H",
+      "eficiencia": 0.7856485391381912,
+      "id_especifica": "39890-0",
+      "id_operador": "O00J432",
+      "nombre": "LARA RODRIGUEZ CARLOS ALBERTO",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "COS/MC+E+EST+VP+JS",
+      "eficiencia": 1.221589624655676,
+      "id_especifica": "37650-2",
+      "id_operador": "O00J669",
+      "nombre": "MELENDEZ CASTILLO CESAR NAVIO",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "CERR/MC+JS+VP",
+      "eficiencia": 0.9734201269558889,
+      "id_especifica": "34124-1",
+      "id_operador": "O00J669",
+      "nombre": "MELENDEZ CASTILLO CESAR NAVIO",
+      "tipocalc": "Espec\u00edfica"
+    },
+    {
+      "activo": true,
+      "descripcion": "COS+E+MG/CIR+VP+JS",
+      "eficiencia": 0.9506510307987647,
+      "id_especifica": "39896-1",
+      "id_operador": "O00J669",
+      "nombre": "MELENDEZ CASTILLO CESAR NAVIO",
+      "tipocalc": "Espec\u00edfica"
+    }
+  ],
+  "operadores": {
+    "O000330": {
+      "id_operador": "O000330",
+      "nombre": "GARCIA DEL RIO CARMEN HERMELINDA"
+    },
+    "O009791": {
+      "id_operador": "O009791",
+      "nombre": "MEZA SALVATIERRA ROXANA MARITZA"
+    },
+    "O00A400": {
+      "id_operador": "O00A400",
+      "nombre": "SANCHEZ VASQUEZ DANIEL HENRY"
+    },
+    "O00F412": {
+      "id_operador": "O00F412",
+      "nombre": "ROQUE RIOJAS MARCO ANTONIO"
+    },
+    "O00F587": {
+      "id_operador": "O00F587",
+      "nombre": "SOTELO LLACCHUA MARCELINA"
+    },
+    "O00F854": {
+      "id_operador": "O00F854",
+      "nombre": "HUANCAS TINEO NIVER"
+    },
+    "O00H317": {
+      "id_operador": "O00H317",
+      "nombre": "SINTI PEZO FLOR DE MARIA"
+    },
+    "O00H726": {
+      "id_operador": "O00H726",
+      "nombre": "ATOCCSA CONDOR LUIS MIGUEL"
+    },
+    "O00H727": {
+      "id_operador": "O00H727",
+      "nombre": "HUAMANI YARANGA JUNIOR JAVIER"
+    },
+    "O00H737": {
+      "id_operador": "O00H737",
+      "nombre": "URIARTE YOVERA CLAUDIA PAMELA"
+    },
+    "O00H961": {
+      "id_operador": "O00H961",
+      "nombre": "MORALES ARISTA VICTOR PERCY"
+    },
+    "O00J156": {
+      "id_operador": "O00J156",
+      "nombre": "FALCON VERAMENDI JAZMIN ROCIO"
+    },
+    "O00J225": {
+      "id_operador": "O00J225",
+      "nombre": "CORI TARAZONA DANY MARILUZ"
+    },
+    "O00J246": {
+      "id_operador": "O00J246",
+      "nombre": "VARGAS FLORES LIZETH"
+    },
+    "O00J255": {
+      "id_operador": "O00J255",
+      "nombre": "VALDERA SANTISTEBAN ELVIS YHOEL"
+    },
+    "O00J311": {
+      "id_operador": "O00J311",
+      "nombre": "YUCRA CASTILLO NOEMI"
+    },
+    "O00J432": {
+      "id_operador": "O00J432",
+      "nombre": "LARA RODRIGUEZ CARLOS ALBERTO"
+    },
+    "O00J625": {
+      "id_operador": "O00J625",
+      "nombre": "LOPEZ RAMOS MARILYN SUSANA"
+    },
+    "O00J669": {
+      "id_operador": "O00J669",
+      "nombre": "MELENDEZ CASTILLO CESAR NAVIO"
+    }
+  }
+}

@@ -1,0 +1,3946 @@
+{
+  "bloques": [
+    {
+      "activo": true,
+      "description": "FRENTE",
+      "id_bloque": "259"
+    },
+    {
+      "activo": true,
+      "description": "ENSAMBLE",
+      "id_bloque": "282"
+    },
+    {
+      "activo": true,
+      "description": "LOOP",
+      "id_bloque": "427"
+    },
+    {
+      "activo": true,
+      "description": "CUELLO RIB",
+      "id_bloque": "202"
+    },
+    {
+      "activo": true,
+      "description": "PU\u00d1O RIB",
+      "id_bloque": "224"
+    },
+    {
+      "activo": true,
+      "description": "CUELLO TELA",
+      "id_bloque": "201"
+    },
+    {
+      "activo": true,
+      "description": "MANGAS",
+      "id_bloque": "219"
+    }
+  ],
+  "errores": {
+    "especificas_fuera_tarifado": [],
+    "especificas_sin_operario": []
+  },
+  "especificas": {
+    "12779": {
+      "activo": true,
+      "descripcion": "UN HOM C/T/MOV+R/T REM RM2",
+      "id_especifica": "12779",
+      "tiempo_estandar": 0.557
+    },
+    "169": {
+      "activo": true,
+      "descripcion": "MED/CORT TWILL COR GUI",
+      "id_especifica": "169",
+      "tiempo_estandar": 0.033
+    },
+    "2144": {
+      "activo": true,
+      "descripcion": "RECORT FALD POLO REM SIM",
+      "id_especifica": "2144",
+      "tiempo_estandar": 0.682
+    },
+    "25481": {
+      "activo": true,
+      "descripcion": "CER CUE+MR1+VOL+HI CR CR1",
+      "id_especifica": "25481",
+      "tiempo_estandar": 0.349
+    },
+    "26027": {
+      "activo": true,
+      "descripcion": "BAST FAL/CIR+T/WAF ESP RB2",
+      "id_especifica": "26027",
+      "tiempo_estandar": 0.857
+    },
+    "31387": {
+      "activo": true,
+      "descripcion": "BAS/FAL/CIR/L+EMP ESP BAC",
+      "id_especifica": "31387",
+      "tiempo_estandar": 0.2945
+    },
+    "36482": {
+      "activo": true,
+      "descripcion": "MR+DS+AS/CIN+LOP+H CR CR1",
+      "id_especifica": "36482",
+      "tiempo_estandar": 1.4215
+    },
+    "40495": {
+      "activo": true,
+      "descripcion": "VO+PG CUE T/WF+HI REM SIM",
+      "id_especifica": "40495",
+      "tiempo_estandar": 1.127
+    },
+    "40517": {
+      "activo": true,
+      "descripcion": "PG P\u00d1+HIL+VP+T/WAF REM ANC",
+      "id_especifica": "40517",
+      "tiempo_estandar": 1.36
+    },
+    "40559": {
+      "activo": true,
+      "descripcion": "PG/CINT/ELAST+HI CR CR1",
+      "id_especifica": "40559",
+      "tiempo_estandar": 0.774
+    },
+    "40761": {
+      "activo": true,
+      "descripcion": "MR+PG/ML+COS+E+TW REM RM2",
+      "id_especifica": "40761",
+      "tiempo_estandar": 2.5797
+    },
+    "41050": {
+      "activo": true,
+      "descripcion": "UB+AC PG/LOG COC+H ESP LOG",
+      "id_especifica": "41050",
+      "tiempo_estandar": 0.3784
+    },
+    "41071": {
+      "activo": true,
+      "descripcion": "PG/CINT/ELAST+ATR CR CR1",
+      "id_especifica": "41071",
+      "tiempo_estandar": 0.894
+    },
+    "41579": {
+      "activo": true,
+      "descripcion": "DS+MR+AS/CIN+IN/LO CR CR1",
+      "id_especifica": "41579",
+      "tiempo_estandar": 1.356
+    },
+    "41580": {
+      "activo": true,
+      "descripcion": "PG/ML+COS+E+TW REM RM2",
+      "id_especifica": "41580",
+      "tiempo_estandar": 2.4055
+    },
+    "5379": {
+      "activo": true,
+      "descripcion": "I HO+REC/ES+PES+MR CR CR1",
+      "id_especifica": "5379",
+      "tiempo_estandar": 0.0
+    },
+    "7899": {
+      "activo": true,
+      "descripcion": "RECOR BASTA M/L RY REM SIM",
+      "id_especifica": "7899",
+      "tiempo_estandar": 0.566
+    },
+    "850": {
+      "activo": true,
+      "descripcion": "CERR+VOLT/PU\u00d1OS RB CR CR1",
+      "id_especifica": "850",
+      "tiempo_estandar": 0.692
+    }
+  },
+  "estilos_cliente": {
+    "TH5050-51": {
+      "activo": true,
+      "id_estilo_cliente": "TH5050-51"
+    },
+    "TH8088-51": {
+      "activo": true,
+      "id_estilo_cliente": "TH8088-51"
+    },
+    "TH9668-51": {
+      "activo": true,
+      "id_estilo_cliente": "TH9668-51"
+    }
+  },
+  "estilos_nettalco": {
+    "97185": {
+      "activo": true,
+      "id_estilo_cliente": "TH9668-51",
+      "id_estilo_nettalco": "97185",
+      "id_tarifado": "28027"
+    },
+    "97271": {
+      "activo": true,
+      "id_estilo_cliente": "TH5050-51",
+      "id_estilo_nettalco": "97271",
+      "id_tarifado": "28085"
+    },
+    "98425": {
+      "activo": true,
+      "id_estilo_cliente": "TH8088-51",
+      "id_estilo_nettalco": "98425",
+      "id_tarifado": "25816"
+    }
+  },
+  "fecha": "2025-04-23 19:41:53",
+  "operador_especifica": [
+    {
+      "activo": true,
+      "descripcion": "UN HOM C/T/MOV+R/T REM RM2",
+      "eficiencia": 0.7420111593571264,
+      "id_especifica": "12779",
+      "id_operador": "O00F723",
+      "nombre": "MALLMA CONTRERAS VICTORIA"
+    },
+    {
+      "activo": true,
+      "descripcion": "CER CUE+MR1+VOL+HI CR CR1",
+      "eficiencia": 0.7901496195679927,
+      "id_especifica": "25481",
+      "id_operador": "O00J329",
+      "nombre": "PACHACUTE RAMOS ANA FRANCISCA"
+    },
+    {
+      "activo": true,
+      "descripcion": "BAST FAL/CIR+T/WAF ESP RB2",
+      "eficiencia": 1.2188409945613012,
+      "id_especifica": "26027",
+      "id_operador": "O00F864",
+      "nombre": "CRUZ ACU\u00d1A SHEFER PABLO"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+DS+AS/CIN+LOP+H CR CR1",
+      "eficiencia": 0.8682729691016984,
+      "id_especifica": "36482",
+      "id_operador": "O006622",
+      "nombre": "CORREA CASTILLO DERSI MARLENY"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+DS+AS/CIN+LOP+H CR CR1",
+      "eficiencia": 1.0492117810455177,
+      "id_especifica": "36482",
+      "id_operador": "O00H479",
+      "nombre": "CAMACHO MOQUILLAZA GLADYS LIZETH"
+    },
+    {
+      "activo": true,
+      "descripcion": "VO+PG CUE T/WF+HI REM SIM",
+      "eficiencia": 0.8277400621906769,
+      "id_especifica": "40495",
+      "id_operador": "O003712",
+      "nombre": "SOLIS HUALLPA CANDELARIA"
+    },
+    {
+      "activo": true,
+      "descripcion": "VO+PG CUE T/WF+HI REM SIM",
+      "eficiencia": 0.5864896987030451,
+      "id_especifica": "40495",
+      "id_operador": "O000478",
+      "nombre": "MINAYA CAPRISTANO SERGIO"
+    },
+    {
+      "activo": true,
+      "descripcion": "VO+PG CUE T/WF+HI REM SIM",
+      "eficiencia": 0.8081043530937848,
+      "id_especifica": "40495",
+      "id_operador": "O00H651",
+      "nombre": "CORDOVA CORDOVA ADELA"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG P\u00d1+HIL+VP+T/WAF REM ANC",
+      "eficiencia": 0.90093823413538,
+      "id_especifica": "40517",
+      "id_operador": "O00A032",
+      "nombre": "QUISPE CRUZ WILFREDO RICHARD"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG P\u00d1+HIL+VP+T/WAF REM ANC",
+      "eficiencia": 0.8542233055217024,
+      "id_especifica": "40517",
+      "id_operador": "O00H069",
+      "nombre": "SOTELO CAMPOMANES ALFONSO"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/CINT/ELAST+HI CR CR1",
+      "eficiencia": 0.9427383855808696,
+      "id_especifica": "40559",
+      "id_operador": "O00H924",
+      "nombre": "CARRETERO MALVACEDA DIANA"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 0.9098221681507559,
+      "id_especifica": "40761",
+      "id_operador": "O008351",
+      "nombre": "CUSI QUISPE LAUREANO"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 0.8785893877162846,
+      "id_especifica": "40761",
+      "id_operador": "O00A032",
+      "nombre": "QUISPE CRUZ WILFREDO RICHARD"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 0.823792322692947,
+      "id_especifica": "40761",
+      "id_operador": "O00F588",
+      "nombre": "ARQUEROS GARCIA JOSE ARTEMIO"
+    },
+    {
+      "activo": true,
+      "descripcion": "MR+PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 1.0288648085931955,
+      "id_especifica": "40761",
+      "id_operador": "O00H069",
+      "nombre": "SOTELO CAMPOMANES ALFONSO"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/CINT/ELAST+ATR CR CR1",
+      "eficiencia": 0.8248441321681361,
+      "id_especifica": "41071",
+      "id_operador": "O00H478",
+      "nombre": "FLORES GONZALES MARIA SONIA"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/CINT/ELAST+ATR CR CR1",
+      "eficiencia": 1.0280813755532856,
+      "id_especifica": "41071",
+      "id_operador": "O00H924",
+      "nombre": "CARRETERO MALVACEDA DIANA"
+    },
+    {
+      "activo": true,
+      "descripcion": "DS+MR+AS/CIN+IN/LO CR CR1",
+      "eficiencia": 0.8899606051871068,
+      "id_especifica": "41579",
+      "id_operador": "O006622",
+      "nombre": "CORREA CASTILLO DERSI MARLENY"
+    },
+    {
+      "activo": true,
+      "descripcion": "DS+MR+AS/CIN+IN/LO CR CR1",
+      "eficiencia": 0.7079085147423533,
+      "id_especifica": "41579",
+      "id_operador": "O00F545",
+      "nombre": "SANDOVAL VENTURA JESSICA MARGOT"
+    },
+    {
+      "activo": true,
+      "descripcion": "DS+MR+AS/CIN+IN/LO CR CR1",
+      "eficiencia": 1.0016352299631006,
+      "id_especifica": "41579",
+      "id_operador": "O00H478",
+      "nombre": "FLORES GONZALES MARIA SONIA"
+    },
+    {
+      "activo": true,
+      "descripcion": "DS+MR+AS/CIN+IN/LO CR CR1",
+      "eficiencia": 0.9611304361512915,
+      "id_especifica": "41579",
+      "id_operador": "O00H479",
+      "nombre": "CAMACHO MOQUILLAZA GLADYS LIZETH"
+    },
+    {
+      "activo": true,
+      "descripcion": "DS+MR+AS/CIN+IN/LO CR CR1",
+      "eficiencia": 0.6438302434432445,
+      "id_especifica": "41579",
+      "id_operador": "O00J635",
+      "nombre": "CALDERON CHIROQUE BLANCA SOLEDAD"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 0.8215372426542352,
+      "id_especifica": "41580",
+      "id_operador": "O008351",
+      "nombre": "CUSI QUISPE LAUREANO"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 0.8548479904685183,
+      "id_especifica": "41580",
+      "id_operador": "O00A032",
+      "nombre": "QUISPE CRUZ WILFREDO RICHARD"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 0.9068818717440282,
+      "id_especifica": "41580",
+      "id_operador": "O000474",
+      "nombre": "SANCHEZ REMIGIO YRMA LUZ"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 0.7993685852284161,
+      "id_especifica": "41580",
+      "id_operador": "O00F588",
+      "nombre": "ARQUEROS GARCIA JOSE ARTEMIO"
+    },
+    {
+      "activo": true,
+      "descripcion": "PG/ML+COS+E+TW REM RM2",
+      "eficiencia": 0.9129064971942398,
+      "id_especifica": "41580",
+      "id_operador": "O00H069",
+      "nombre": "SOTELO CAMPOMANES ALFONSO"
+    },
+    {
+      "activo": true,
+      "descripcion": "I HO+REC/ES+PES+MR CR CR1",
+      "eficiencia": 0.7573013436465851,
+      "id_especifica": "5379",
+      "id_operador": "O00J840",
+      "nombre": "PANDURO PI\u00d1A ERIKA DEL PILAR"
+    },
+    {
+      "activo": true,
+      "descripcion": "CERR+VOLT/PU\u00d1OS RB CR CR1",
+      "eficiencia": 0.5005875205832041,
+      "id_especifica": "850",
+      "id_operador": "O00H959",
+      "nombre": "PASMI\u00d1O TENAZOA ANGELA BEATRIZ"
+    },
+    {
+      "activo": true,
+      "descripcion": "MED/CORT TWILL COR GUI",
+      "eficiencia": 0.45,
+      "id_especifica": "169",
+      "id_operador": "O000474",
+      "nombre": "SANCHEZ REMIGIO YRMA LUZ"
+    },
+    {
+      "activo": true,
+      "descripcion": "UB+AC PG/LOG COC+H ESP LOG",
+      "eficiencia": 0.45,
+      "id_especifica": "41050",
+      "id_operador": "O003712",
+      "nombre": "SOLIS HUALLPA CANDELARIA"
+    },
+    {
+      "activo": true,
+      "descripcion": "BAS/FAL/CIR/L+EMP ESP BAC",
+      "eficiencia": 4.65,
+      "id_especifica": "31387",
+      "id_operador": "O000474",
+      "nombre": "SANCHEZ REMIGIO YRMA LUZ"
+    },
+    {
+      "activo": true,
+      "descripcion": "RECORT FALD POLO REM SIM",
+      "eficiencia": 4.65,
+      "id_especifica": "2144",
+      "id_operador": "O000474",
+      "nombre": "SANCHEZ REMIGIO YRMA LUZ"
+    },
+    {
+      "activo": true,
+      "descripcion": "RECOR BASTA M/L RY REM SIM",
+      "eficiencia": 0.66,
+      "id_especifica": "7899",
+      "id_operador": "O000474",
+      "nombre": "SANCHEZ REMIGIO YRMA LUZ"
+    }
+  ],
+  "operadores": {
+    "O000474": {
+      "activo": true,
+      "id_operador": "O000474",
+      "nombre": "SANCHEZ REMIGIO YRMA LUZ"
+    },
+    "O000478": {
+      "activo": true,
+      "id_operador": "O000478",
+      "nombre": "MINAYA CAPRISTANO SERGIO"
+    },
+    "O003712": {
+      "activo": true,
+      "id_operador": "O003712",
+      "nombre": "SOLIS HUALLPA CANDELARIA"
+    },
+    "O006622": {
+      "activo": true,
+      "id_operador": "O006622",
+      "nombre": "CORREA CASTILLO DERSI MARLENY"
+    },
+    "O008351": {
+      "activo": true,
+      "id_operador": "O008351",
+      "nombre": "CUSI QUISPE LAUREANO"
+    },
+    "O00A032": {
+      "activo": true,
+      "id_operador": "O00A032",
+      "nombre": "QUISPE CRUZ WILFREDO RICHARD"
+    },
+    "O00F545": {
+      "activo": true,
+      "id_operador": "O00F545",
+      "nombre": "SANDOVAL VENTURA JESSICA MARGOT"
+    },
+    "O00F588": {
+      "activo": true,
+      "id_operador": "O00F588",
+      "nombre": "ARQUEROS GARCIA JOSE ARTEMIO"
+    },
+    "O00F723": {
+      "activo": true,
+      "id_operador": "O00F723",
+      "nombre": "MALLMA CONTRERAS VICTORIA"
+    },
+    "O00F864": {
+      "activo": true,
+      "id_operador": "O00F864",
+      "nombre": "CRUZ ACU\u00d1A SHEFER PABLO"
+    },
+    "O00H069": {
+      "activo": true,
+      "id_operador": "O00H069",
+      "nombre": "SOTELO CAMPOMANES ALFONSO"
+    },
+    "O00H478": {
+      "activo": true,
+      "id_operador": "O00H478",
+      "nombre": "FLORES GONZALES MARIA SONIA"
+    },
+    "O00H479": {
+      "activo": true,
+      "id_operador": "O00H479",
+      "nombre": "CAMACHO MOQUILLAZA GLADYS LIZETH"
+    },
+    "O00H651": {
+      "activo": true,
+      "id_operador": "O00H651",
+      "nombre": "CORDOVA CORDOVA ADELA"
+    },
+    "O00H924": {
+      "activo": true,
+      "id_operador": "O00H924",
+      "nombre": "CARRETERO MALVACEDA DIANA"
+    },
+    "O00H959": {
+      "activo": true,
+      "id_operador": "O00H959",
+      "nombre": "PASMI\u00d1O TENAZOA ANGELA BEATRIZ"
+    },
+    "O00J329": {
+      "activo": true,
+      "id_operador": "O00J329",
+      "nombre": "PACHACUTE RAMOS ANA FRANCISCA"
+    },
+    "O00J635": {
+      "activo": true,
+      "id_operador": "O00J635",
+      "nombre": "CALDERON CHIROQUE BLANCA SOLEDAD"
+    },
+    "O00J840": {
+      "activo": true,
+      "id_operador": "O00J840",
+      "nombre": "PANDURO PI\u00d1A ERIKA DEL PILAR"
+    }
+  },
+  "ordenes_costura": {
+    "901488": {
+      "activo": true,
+      "fecha_despacho": "2025-04-04",
+      "id_estilo_nettalco": "97185",
+      "id_orden_costura": "901488",
+      "prioridad": 30
+    },
+    "901918": {
+      "activo": true,
+      "fecha_despacho": "2025-05-27",
+      "id_estilo_nettalco": "97185",
+      "id_orden_costura": "901918",
+      "prioridad": 10
+    },
+    "902418": {
+      "activo": true,
+      "fecha_despacho": "2025-04-04",
+      "id_estilo_nettalco": "97185",
+      "id_orden_costura": "902418",
+      "prioridad": 30
+    },
+    "902987": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "97271",
+      "id_orden_costura": "902987",
+      "prioridad": 20
+    },
+    "903052": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "97271",
+      "id_orden_costura": "903052",
+      "prioridad": 20
+    },
+    "903545": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "97185",
+      "id_orden_costura": "903545",
+      "prioridad": 20
+    },
+    "903546": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "97185",
+      "id_orden_costura": "903546",
+      "prioridad": 20
+    },
+    "903807": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "97185",
+      "id_orden_costura": "903807",
+      "prioridad": 20
+    },
+    "903808": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "97185",
+      "id_orden_costura": "903808",
+      "prioridad": 20
+    },
+    "903931": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "97185",
+      "id_orden_costura": "903931",
+      "prioridad": 20
+    },
+    "904122": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "98425",
+      "id_orden_costura": "904122",
+      "prioridad": 20
+    },
+    "904123": {
+      "activo": true,
+      "fecha_despacho": "2025-04-28",
+      "id_estilo_nettalco": "98425",
+      "id_orden_costura": "904123",
+      "prioridad": 20
+    }
+  },
+  "paquete_especifica": [
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "901488_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_16"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_16"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "901488_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "901488_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902418_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "902418_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_16"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_17"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903052_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902987_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902987_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902987_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902987_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902987_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "902987_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903545_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903545_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903545_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903545_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903546_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903807_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903807_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903807_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903808_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903808_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903808_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903808_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903808_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903808_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903808_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903808_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903808_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903808_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903808_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903808_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903808_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903808_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903808_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903808_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903808_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903808_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903808_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_09"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_13"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_07"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_15"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_02"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_12"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_06"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_14"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_05"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_10"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_04"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_08"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_11"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_03"
+    },
+    {
+      "activo": true,
+      "id_especifica": "169",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850",
+      "id_paquete": "903931_01"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481",
+      "id_paquete": "903931_01"
+    }
+  ],
+  "tarifados": {
+    "25816": {
+      "activo": true,
+      "id_tarifado": "25816"
+    },
+    "28027": {
+      "activo": true,
+      "id_tarifado": "28027"
+    },
+    "28085": {
+      "activo": true,
+      "id_tarifado": "28085"
+    }
+  },
+  "ticket_especificas": [
+    {
+      "activo": true,
+      "id_especifica": "169"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41050"
+    },
+    {
+      "activo": true,
+      "id_especifica": "850"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41580"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40517"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41579"
+    },
+    {
+      "activo": true,
+      "id_especifica": "41071"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40495"
+    },
+    {
+      "activo": true,
+      "id_especifica": "31387"
+    },
+    {
+      "activo": true,
+      "id_especifica": "12779"
+    },
+    {
+      "activo": true,
+      "id_especifica": "25481"
+    },
+    {
+      "activo": true,
+      "id_especifica": "36482"
+    },
+    {
+      "activo": true,
+      "id_especifica": "26027"
+    },
+    {
+      "activo": true,
+      "id_especifica": "2144"
+    },
+    {
+      "activo": true,
+      "id_especifica": "7899"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40761"
+    },
+    {
+      "activo": true,
+      "id_especifica": "40559"
+    }
+  ],
+  "tickets": [
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "09",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "09",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 11,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "13",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 11,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "13",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "07",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "07",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "15",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "15",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "02",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "02",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "CERR+VOLT/PU\u00d1OS RB",
+      "ESPECIFICA": "850",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "02",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 15,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "12",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 15,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "12",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 15,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "06",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 15,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "06",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "14",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "14",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 15,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "05",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 15,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "05",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "10",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "10",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 18,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "04",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 18,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "04",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "08",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 29,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "08",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 18,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "11",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 18,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "11",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 18,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "03",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 18,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "03",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "16",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "16",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "01",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 30,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "901488",
+      "PAQUETE": "01",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 32,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "09",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 32,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "09",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 32,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "13",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 32,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "13",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 14,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "07",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 14,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "07",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 31,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "02",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 31,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "02",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 31,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "12",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 31,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "12",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 22,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "06",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 22,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "06",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 31,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "14",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 31,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "14",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 22,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "05",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 22,
+      "DESCRIPCION": "UB+AC PG/LOG COC+H",
+      "ESPECIFICA": "41050",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "05",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 31,
+      "DESCRIPCION": "MED/CORT TWILL",
+      "ESPECIFICA": "169",
+      "ESTILO_CLIENTE": "TH9668-51",
+      "ESTILO_NETTALCO": "97185",
+      "FECHA_DESPACHO": "2025-04-04",
+      "ORDEN_COSTURA": "902418",
+      "PAQUETE": "10",
+      "TARIFADO": "28027",
+      "activo": true
+    },
+    {
+      "CANTIDAD_PRENDAS": 31,
+      "DES
